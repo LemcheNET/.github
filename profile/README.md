@@ -7,10 +7,6 @@
 
 Open-source tools and infrastructure experiments by [Valdemar Lemche](https://lemche.net). Most of them started as a problem on my own desk that nobody else had bothered to solve, or had solved in a way I could not live with.
 
-## Architecture
-
-[sovereign-ai-workstation](https://github.com/LemcheNET/sovereign-ai-workstation) is the design, build handbook, code, and critical review of a bare-metal AI workstation that keeps private work local and uses cloud models on purpose. It is one machine, documented as if it were an enterprise: C4 models, decision records, a risk register, and a review of what still does not work.
-
 ## Linux desktop
 
 | Project | What it does |
@@ -19,7 +15,11 @@ Open-source tools and infrastructure experiments by [Valdemar Lemche](https://le
 | [mic-indicator](https://github.com/LemcheNET/mic-indicator) | A Plasma 6 panel widget that shows whether the microphone is muted, live, or in use |
 | [clauds-kde](https://github.com/LemcheNET/clauds-kde) | Switches the Claude desktop app between accounts from the system tray |
 
-Two related projects live in their own organisations: [HamsterProjekt](https://github.com/HamsterProjekt), a revival of the Hamster time tracker, and [Linux Hello](https://github.com/LinuxHello), passkeys for the Linux desktop. Everything above is described at [products.lemche.net](https://products.lemche.net).
+Related projects live in their own organisations: [HamsterProjekt](https://github.com/HamsterProjekt), a revival of the Hamster time tracker, and [Linux Hello](https://github.com/LinuxHello), passkeys for the Linux desktop. Everything above is described at [products.lemche.net](https://products.lemche.net).
+
+## Architecture
+
+The [Sovereign AI Workstation](https://github.com/Sovereign-AI-Workstation) has its own organisation: a bare-metal AI workstation that keeps private work local and uses cloud models on purpose, documented as if it were an enterprise. Start with the [public reference repository](https://github.com/Sovereign-AI-Workstation/sovereign-ai-workstation).
 
 ## Infrastructure and identity
 
