@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="lemchenet-lockup-dark.svg">
-    <img src="lemchenet-lockup.svg" alt="Lemche.NET" height="56">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LemcheNET/.github/main/profile/lemchenet-lockup-dark.svg">
+    <img src="https://raw.githubusercontent.com/LemcheNET/.github/main/profile/lemchenet-lockup.svg" alt="Lemche.NET" height="56">
   </picture>
 </p>
 
