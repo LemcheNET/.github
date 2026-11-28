@@ -7,6 +7,10 @@
 
 Open-source tools and infrastructure experiments by [Valdemar Lemche](https://lemche.net). Most of them started as a problem on my own desk that nobody else had bothered to solve, or had solved in a way I could not live with.
 
+## Architecture
+
+[sovereign-ai-workstation](https://github.com/LemcheNET/sovereign-ai-workstation) is the design, build handbook, code, and critical review of a bare-metal AI workstation that keeps private work local and uses cloud models on purpose. It is one machine, documented as if it were an enterprise: C4 models, decision records, a risk register, and a review of what still does not work.
+
 ## Linux desktop
 
 | Project | What it does |
