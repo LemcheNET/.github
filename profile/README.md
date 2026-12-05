@@ -15,7 +15,16 @@ Open-source tools and infrastructure experiments by [Valdemar Lemche](https://le
 | [mic-indicator](https://github.com/LemcheNET/mic-indicator) | A Plasma 6 panel widget that shows whether the microphone is muted, live, or in use |
 | [clauds-kde](https://github.com/LemcheNET/clauds-kde) | Switches the Claude desktop app between accounts from the system tray |
 
-Related projects live in their own organisations: [HamsterProjekt](https://github.com/HamsterProjekt), a revival of the Hamster time tracker, and [Linux Hello](https://github.com/LinuxHello), passkeys for the Linux desktop. Everything above is described at [products.lemche.net](https://products.lemche.net).
+Related projects live in their own organisations: [HamsterProjekt](https://github.com/HamsterProjekt), a revival of the Hamster time tracker, and [Linux Hello](https://github.com/LinuxHello), passkeys for the Linux desktop.
+
+## Git tools
+
+| Project | What it does |
+| :-- | :-- |
+| [git-ai](https://github.com/LemcheNET/git-ai) | `git ai` drafts a commit message for the staged changes with a local model; cloud models only if you allow it |
+| [git-dco](https://github.com/LemcheNET/git-dco) | `git dco` certifies pull requests opened by an agent or a bot: your DCO sign-off, signed with your key |
+
+Everything above is described at [products.lemche.net](https://products.lemche.net). msol, mic-indicator, clauds-kde, git-ai and git-dco install from one signed [apt repository](https://products.lemche.net/#apt) (Debian, Ubuntu, Kubuntu, KDE neon).
 
 ## Architecture
 
