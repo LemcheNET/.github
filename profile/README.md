@@ -34,7 +34,7 @@ The [Sovereign AI Workstation](https://github.com/Sovereign-AI-Workstation) has 
 
 | Project | What it does |
 | :-- | :-- |
-| [ansible-filters-ldif](https://github.com/LemcheNET/ansible-filters-ldif) | Ansible filters to read and write LDIF |
+| [ansible-filters-ldif](https://github.com/LemcheNET-Ansible/ansible-filters-ldif) | Ansible filters to read and write LDIF |
 | [docker-simplesamlphp](https://github.com/LemcheNET/docker-simplesamlphp) | A SimpleSAMLphp image for testing federated sign-on |
 | [mkcert](https://github.com/LemcheNET/mkcert) | Generates scripts to create and manage certificates and keys |
 
